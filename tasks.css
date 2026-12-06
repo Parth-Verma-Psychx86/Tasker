@@ -1,0 +1,46 @@
+
+.task-container {
+    max-width: 950px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.task-container h2 {
+    color: #172554;
+    margin-bottom: 10px;
+}
+
+.task-input {
+    display: flex;
+    gap: 12px;
+    margin: 25px 0;
+}
+
+.task-input input {
+    flex: 1;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+}
+
+.task-input button {
+    padding: 12px 22px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.task-card {
+    background: white;
+    padding: 22px;
+    margin: 15px 0;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.task-card h3 {
+    color: #172554;
+    margin-bottom: 10px;
+}
